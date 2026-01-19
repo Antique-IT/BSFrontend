@@ -1,0 +1,41 @@
+bsapp/
+├── public/
+│   └── index.html
+├── src/
+│   ├── assets/
+│   │   └── images/
+│   ├── components/
+│   │   ├── auth/
+│   │   ├── common/
+│   │   ├── layout/
+│   │   └── certificateRequests/ # Components specific to Certificate Request & Applicant UI
+│   │       ├── ApplicantForm.js
+│   │       └── RequestListTable.js
+│   ├── contexts/
+│   ├── hooks/
+│   ├── pages/
+│   │   ├── Auth/
+│   │   │   └── LoginPage.js
+│   │   ├── Dashboard/
+│   │   │   └── UserDashboardPage.js
+│   │   ├── HomePage.js
+│   │   ├── CertificateRequestsPage.js
+│   │   ├── CertificateTemplatesPage.js
+│   │   ├── ResidentsListPage.js
+│   │   └── NotFoundPage.js
+│   ├── services/
+│   │   ├── auth.js
+│   │   ├── applicant.js
+│   │   ├── certificateTemplate.js
+│   │   ├── certificateRequest.js
+│   │   ├── resident.js
+│   │   └── api.js
+│   ├── styles/             # NEW: Dedicated folder for CSS files
+│   │   └── index.css       # Global styles (moved from src/)
+│   │   # └── components.css # Example: styles for reusable components
+│   │   # └── themes/        # Example: theme-specific styles
+│   ├── App.js
+│   └── index.js
+├── .env
+├── package.json
+└── README.md

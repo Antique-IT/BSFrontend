@@ -1,0 +1,25 @@
+/**
+ * bsapp/src/styles/index.css
+ *
+ * @format
+ */
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+
+/* Basic layout for pages to ensure content is below navbar */
+.page-content {
+  padding-top: 56px; /* Adjust based on your Navbar height if fixed-top */
+  min-height: calc(100vh - 56px); /* Ensures content pushes footer down */
+}
